@@ -21,7 +21,7 @@ export default function PrivacyPage() {
                             Privacy Policy
                         </h1>
                         <p className="text-white/40">
-                            Last updated: February 21, 2026
+                            Last updated: December 25, 2026
                         </p>
                     </div>
 
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
                         <section>
                             <p className="text-white/60 text-lg leading-relaxed">
                                 Third & Manageable (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the Third & Manageable website
-                                (thirdandmanageable.com) and mobile application. This Privacy Policy explains how we collect,
+                                (thirdmanageable.com) and mobile application. This Privacy Policy explains how we collect,
                                 use, disclose, and safeguard your information when you visit our website or use our app.
                                 Please read this policy carefully.
                             </p>
@@ -47,14 +47,16 @@ export default function PrivacyPage() {
                                     <h3 className="text-lg font-semibold mb-3 text-white">Personal Information</h3>
                                     <p className="text-white/50 leading-relaxed">
                                         We collect account information you provide, including your name, email address,
-                                        athlete profile details (sport, athlete status, school/organization), and any content
+                                        athlete profile details (sport, athlete status, school/organization), photos you upload, and content
                                         you submit in check-ins, messages, support requests, and community interactions.
+                                        We associate these records with your account ID. Your answers can include mood,
+                                        injury or recovery information, training goals and progress on your plan.
                                     </p>
                                 </div>
                                 <div className="p-6 bg-white/5 rounded-xl border border-white/10">
                                     <h3 className="text-lg font-semibold mb-3 text-white">Technical Data</h3>
                                     <p className="text-white/50 leading-relaxed">
-                                        We collect technical data needed to run the app and website, such as device push tokens,
+                                        We collect technical data needed to run the app and website, such as installation IDs, device push tokens, crash reports,
                                         service logs, IP addresses, browser type, operating system, referring URLs, pages visited,
                                         and access times. This data helps us maintain, improve, and secure our services.
                                     </p>
@@ -115,6 +117,39 @@ export default function PrivacyPage() {
                             </div>
                         </section>
 
+                        {/* Optional AI coaching */}
+                        <section>
+                            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">
+                                The Clipboard and AI sharing
+                            </h2>
+                            <div className="p-6 bg-white/5 rounded-xl border border-white/10 space-y-4">
+                                <p className="text-white/50 leading-relaxed">
+                                    When you use The Clipboard, messages and chat history, check-ins including notes,
+                                    profile details such as your name, sport, school and goals, and relevant Game Plan
+                                    and memory details may be shared with OpenAI to generate coaching replies,
+                                    suggestions and memory notes. This can include health details you choose to share.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    In app versions with AI sharing controls, you can choose whether to share this
+                                    information. You can change the choice for your account on this device in Profile
+                                    under Clipboard settings. Turning sharing off stops new AI requests for this account
+                                    on this device. Your existing check-ins and conversations stay in your account.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    Older versions may send requests through OpenCode and its model providers without
+                                    this setting. Update the app on each device to use the sharing controls.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    Turning sharing off cannot recall requests already sent. Under its default API
+                                    policy, OpenAI may keep request and response content in abuse monitoring logs for
+                                    up to 30 days, or longer when required by law or needed to prevent harm. Read{" "}
+                                    <a href="https://platform.openai.com/docs/guides/your-data" className="text-white underline hover:no-underline">
+                                        how OpenAI handles API data
+                                    </a> for details.
+                                </p>
+                            </div>
+                        </section>
+
                         {/* Third-Party Services */}
                         <section>
                             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">
@@ -127,7 +162,9 @@ export default function PrivacyPage() {
                             </p>
                             <ul className="space-y-2">
                                 {[
-                                    "Firebase (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging)",
+                                    "Appwrite and Firebase for sign-in and account data",
+                                    "Expo for app updates, error reporting and notifications",
+                                    "OpenAI for AI coaching and OpenCode for older app versions",
                                     "Analytics services to understand usage patterns",
                                     "Hosting and content delivery services",
                                 ].map((item, i) => (
@@ -219,10 +256,10 @@ export default function PrivacyPage() {
                                     For privacy requests, questions, or support, contact us at:
                                 </p>
                                 <a
-                                    href="mailto:support@thirdandmanageable.com"
+                                    href="mailto:support@thirdmanageable.com"
                                     className="text-white font-semibold text-lg hover:underline mt-2 inline-block"
                                 >
-                                    support@thirdandmanageable.com
+                                    support@thirdmanageable.com
                                 </a>
                             </div>
                         </section>
