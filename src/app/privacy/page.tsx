@@ -21,7 +21,7 @@ export default function PrivacyPage() {
                             Privacy Policy
                         </h1>
                         <p className="text-white/40">
-                            Last updated: February 21, 2026
+                            Last updated: December 25, 2026
                         </p>
                     </div>
 
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
                         <section>
                             <p className="text-white/60 text-lg leading-relaxed">
                                 Third & Manageable (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the Third & Manageable website
-                                (thirdandmanageable.com) and mobile application. This Privacy Policy explains how we collect,
+                                (thirdmanageable.com) and mobile application. This Privacy Policy explains how we collect,
                                 use, disclose, and safeguard your information when you visit our website or use our app.
                                 Please read this policy carefully.
                             </p>
@@ -111,6 +111,27 @@ export default function PrivacyPage() {
                                 <p className="text-white/50 leading-relaxed">
                                     We do not sell your personal information to third parties. Community data is used solely to
                                     maintain a safe, respectful environment for all users.
+                                </p>
+                            </div>
+                        </section>
+
+                        {/* Optional AI coaching */}
+                        <section>
+                            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">
+                                The Clipboard and AI sharing
+                            </h2>
+                            <div className="p-6 bg-white/5 rounded-xl border border-white/10 space-y-4">
+                                <p className="text-white/50 leading-relaxed">
+                                    When you use The Clipboard, messages and chat history, check-ins including notes,
+                                    profile details such as your name, sport, school and goals, and relevant Game Plan
+                                    and memory details may be shared with OpenAI to generate coaching replies,
+                                    suggestions and memory notes. This can include health details you choose to share.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    In app versions with AI sharing controls, you can choose whether to share this
+                                    information. You can change the choice for your account on this device in Profile
+                                    under Clipboard settings. Turning sharing off stops new AI requests from those
+                                    versions. Your existing check-ins and conversations stay in your account.
                                 </p>
                             </div>
                         </section>
@@ -219,10 +240,10 @@ export default function PrivacyPage() {
                                     For privacy requests, questions, or support, contact us at:
                                 </p>
                                 <a
-                                    href="mailto:support@thirdandmanageable.com"
+                                    href="mailto:support@thirdmanageable.com"
                                     className="text-white font-semibold text-lg hover:underline mt-2 inline-block"
                                 >
-                                    support@thirdandmanageable.com
+                                    support@thirdmanageable.com
                                 </a>
                             </div>
                         </section>

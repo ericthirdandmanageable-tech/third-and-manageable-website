@@ -31,7 +31,7 @@ export default function TermsPage() {
                         <section>
                             <p className="text-white/60 text-lg leading-relaxed">
                                 Welcome to Third & Manageable. These Terms and Conditions (&quot;Terms&quot;) govern your use of the
-                                Third & Manageable website (thirdandmanageable.com) and mobile application (&quot;Services&quot;).
+                                Third & Manageable website (thirdmanageable.com) and mobile application (&quot;Services&quot;).
                                 By accessing or using our Services, you agree to be bound by these Terms.
                                 Please read them carefully before using our platform.
                             </p>
@@ -242,10 +242,10 @@ export default function TermsPage() {
                                     For legal or support questions, contact us at:
                                 </p>
                                 <a
-                                    href="mailto:support@thirdandmanageable.com"
+                                    href="mailto:support@thirdmanageable.com"
                                     className="text-white font-semibold text-lg hover:underline mt-2 inline-block"
                                 >
-                                    support@thirdandmanageable.com
+                                    support@thirdmanageable.com
                                 </a>
                             </div>
                         </section>

@@ -95,7 +95,7 @@ export default function AccountDeletionPage() {
                 you can request deletion by contacting support through the link below.
               </p>
               <a
-                href="mailto:support@thirdandmanageable.com?subject=Account%20Deletion%20Request&body=Please%20delete%20my%20Third%20%26%20Manageable%20account.%0A%0AAccount%20email%3A%20%0AReason%20(optional)%3A%20"
+                href="mailto:support@thirdmanageable.com?subject=Account%20Deletion%20Request&body=Please%20delete%20my%20Third%20%26%20Manageable%20account.%0A%0AAccount%20email%3A%20%0AReason%20(optional)%3A%20"
                 className="inline-flex items-center justify-center px-5 py-3 bg-white text-[#040485] font-semibold rounded-lg hover:bg-gray-100 transition-colors"
               >
                 Request Account Deletion

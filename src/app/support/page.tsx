@@ -11,20 +11,20 @@ const supportChannels = [
     {
         title: "General Support",
         description: "Questions about the app, website, or your account.",
-        actionLabel: "support@thirdandmanageable.com",
-        actionHref: "mailto:support@thirdandmanageable.com?subject=General%20Support%20Request",
+        actionLabel: "support@thirdmanageable.com",
+        actionHref: "mailto:support@thirdmanageable.com?subject=General%20Support%20Request",
     },
     {
         title: "Account Help",
         description: "Login issues, password reset problems, or account access requests.",
         actionLabel: "Email Account Help",
-        actionHref: "mailto:support@thirdandmanageable.com?subject=Account%20Help",
+        actionHref: "mailto:support@thirdmanageable.com?subject=Account%20Help",
     },
     {
         title: "Safety and Reporting",
         description: "Report harmful behavior, abusive content, or community concerns.",
         actionLabel: "Report a Safety Issue",
-        actionHref: "mailto:support@thirdandmanageable.com?subject=Safety%20Report",
+        actionHref: "mailto:support@thirdmanageable.com?subject=Safety%20Report",
     },
 ];
 
