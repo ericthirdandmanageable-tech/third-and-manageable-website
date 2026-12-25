@@ -47,14 +47,16 @@ export default function PrivacyPage() {
                                     <h3 className="text-lg font-semibold mb-3 text-white">Personal Information</h3>
                                     <p className="text-white/50 leading-relaxed">
                                         We collect account information you provide, including your name, email address,
-                                        athlete profile details (sport, athlete status, school/organization), and any content
+                                        athlete profile details (sport, athlete status, school/organization), photos you upload, and content
                                         you submit in check-ins, messages, support requests, and community interactions.
+                                        We associate these records with your account ID. Your answers can include mood,
+                                        injury or recovery information, training goals and progress on your plan.
                                     </p>
                                 </div>
                                 <div className="p-6 bg-white/5 rounded-xl border border-white/10">
                                     <h3 className="text-lg font-semibold mb-3 text-white">Technical Data</h3>
                                     <p className="text-white/50 leading-relaxed">
-                                        We collect technical data needed to run the app and website, such as device push tokens,
+                                        We collect technical data needed to run the app and website, such as installation IDs, device push tokens, crash reports,
                                         service logs, IP addresses, browser type, operating system, referring URLs, pages visited,
                                         and access times. This data helps us maintain, improve, and secure our services.
                                     </p>
@@ -130,8 +132,20 @@ export default function PrivacyPage() {
                                 <p className="text-white/50 leading-relaxed">
                                     In app versions with AI sharing controls, you can choose whether to share this
                                     information. You can change the choice for your account on this device in Profile
-                                    under Clipboard settings. Turning sharing off stops new AI requests from those
-                                    versions. Your existing check-ins and conversations stay in your account.
+                                    under Clipboard settings. Turning sharing off stops new AI requests for this account
+                                    on this device. Your existing check-ins and conversations stay in your account.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    Older versions may send requests through OpenCode and its model providers without
+                                    this setting. Update the app on each device to use the sharing controls.
+                                </p>
+                                <p className="text-white/50 leading-relaxed">
+                                    Turning sharing off cannot recall requests already sent. Under its default API
+                                    policy, OpenAI may keep request and response content in abuse monitoring logs for
+                                    up to 30 days, or longer when required by law or needed to prevent harm. Read{" "}
+                                    <a href="https://platform.openai.com/docs/guides/your-data" className="text-white underline hover:no-underline">
+                                        how OpenAI handles API data
+                                    </a> for details.
                                 </p>
                             </div>
                         </section>
@@ -148,7 +162,9 @@ export default function PrivacyPage() {
                             </p>
                             <ul className="space-y-2">
                                 {[
-                                    "Firebase (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging)",
+                                    "Appwrite and Firebase for sign-in and account data",
+                                    "Expo for app updates, error reporting and notifications",
+                                    "OpenAI for AI coaching and OpenCode for older app versions",
                                     "Analytics services to understand usage patterns",
                                     "Hosting and content delivery services",
                                 ].map((item, i) => (
